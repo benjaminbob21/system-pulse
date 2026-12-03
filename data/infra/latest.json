@@ -1,16 +1,16 @@
 {
-  "timestamp": "2026-12-03T15:59:53.321905+00:00",
-  "formatted_time": "2026-12-03 15:59:53 UTC",
+  "timestamp": "2026-12-03T21:07:17.995833+00:00",
+  "formatted_time": "2026-12-03 21:07:17 UTC",
   "date": "2026-12-03",
   "overall_status": "healthy",
   "uptime_percent": 100.0,
-  "average_latency_ms": 46.78,
+  "average_latency_ms": 35.7,
   "total_services": 4,
   "services_up": 4,
   "services": [
     {
       "status": "up",
-      "latency_ms": 66.17,
+      "latency_ms": 7.9,
       "code": 200,
       "name": "Oracle Always-Free Production Cluster",
       "url": "tcp://cloud-node-01.internal:22"
@@ -20,21 +20,21 @@
       "url": "https://api.github.com/zen",
       "status": "up",
       "code": 200,
-      "latency_ms": 60.6
+      "latency_ms": 30.55
     },
     {
       "name": "SEC EDGAR API Gateway",
       "url": "https://data.sec.gov/submissions/...",
       "status": "up",
       "code": 200,
-      "latency_ms": 52.18
+      "latency_ms": 82.71
     },
     {
       "name": "PyPI Package Registry",
       "url": "https://pypi.org/pypi/requests/json",
       "status": "up",
       "code": 200,
-      "latency_ms": 8.17
+      "latency_ms": 21.64
     }
   ]
 }
