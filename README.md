@@ -6,50 +6,50 @@
 
 > **System Pulse** is an automated dual-engine telemetry dashboard. It monitors 24/7 cloud infrastructure health across Oracle Cloud / APIs and generates daily quantitative market sector momentum & factor scores at market close.
 
-*Last Telemetry Refresh: `2026-12-03 21:07:33 UTC`*
+*Last Telemetry Refresh: `2026-12-04 10:45:23 UTC`*
 
 ---
 
 ## 🛰️ 1. Cloud Infrastructure & Service Health
 
-**Overall Status:** `🟢 Operational` | **Uptime:** `100.0%` | **Avg Latency:** `35.7 ms`
+**Overall Status:** `🟢 Operational` | **Uptime:** `100.0%` | **Avg Latency:** `65.12 ms`
 
 | Monitored Service | Target / Endpoint | Status | Response Time |
 | :--- | :--- | :---: | :---: |
-| **Oracle Always-Free Production Cluster** | `tcp://cloud-node-01.internal:22` | 🟢 UP | `7.9 ms` *(code: 200)* |
-| **GitHub Core API** | `https://api.github.com/zen` | 🟢 UP | `30.55 ms` *(code: 200)* |
-| **SEC EDGAR API Gateway** | `https://data.sec.gov/submissions/...` | 🟢 UP | `82.71 ms` *(code: 200)* |
-| **PyPI Package Registry** | `https://pypi.org/pypi/requests/json` | 🟢 UP | `21.64 ms` *(code: 200)* |
+| **Oracle Always-Free Production Cluster** | `tcp://cloud-node-01.internal:22` | 🟢 UP | `25.28 ms` *(code: 200)* |
+| **GitHub Core API** | `https://api.github.com/zen` | 🟢 UP | `81.13 ms` *(code: 200)* |
+| **SEC EDGAR API Gateway** | `https://data.sec.gov/submissions/...` | 🟢 UP | `112.55 ms` *(code: 200)* |
+| **PyPI Package Registry** | `https://pypi.org/pypi/requests/json` | 🟢 UP | `41.51 ms` *(code: 200)* |
 
 ---
 
 ## 📈 2. Daily Market Pulse & Sector Momentum
 
-**Macro Regime:** `Neutral / Stable` | **VIX Volatility:** `18.63`
+**Macro Regime:** `Neutral / Stable` | **VIX Volatility:** `20.51`
 
 ### 📊 Major Indices
 | Index | Level | 1-Day Change |
 | :--- | :---: | :---: |
-| **S&P 500** (`^GSPC`) | $0.00 | 🟢 `+0.00%` |
+| **S&P 500** (`^GSPC`) | $7,405.98 | 🟢 `+0.06%` |
 | **Nasdaq Composite** (`^IXIC`) | $24,773.02 | 🟢 `+0.34%` |
-| **Dow Jones** (`^DJI`) | $51,156.87 | 🔴 `-0.20%` |
-| **Russell 2000** (`^RUT`) | $2,777.19 | 🔴 `-0.15%` |
-| **CBOE Volatility (VIX)** (`^VIX`) | $18.63 | 🟢 `+1.36%` |
-| **US 10-Year Yield** (`^TNX`) | $5.08 | 🟢 `-0.00%` |
+| **Dow Jones** (`^DJI`) | $0.00 | 🟢 `+0.00%` |
+| **Russell 2000** (`^RUT`) | $2,778.70 | 🔴 `-0.09%` |
+| **CBOE Volatility (VIX)** (`^VIX`) | $20.51 | 🟢 `+11.11%` |
+| **US 10-Year Yield** (`^TNX`) | $5.08 | 🟢 `+0.00%` |
 
 ### 🏢 Sector Rotation Heatmap
 | Sector | ETF Ticker | 1-Day Change | 1-Month Trend |
 | :--- | :---: | :---: | :---: |
-| **Technology** | `XLK` | 🟢 `+1.83%` | `-5.34%` |
+| **Technology** | `XLK` | 🟢 `+1.84%` | `-5.33%` |
 | **Materials** | `XLB` | 🟢 `+1.24%` | `-3.15%` |
 | **Industrials** | `XLI` | 🟢 `+0.83%` | `+1.68%` |
-| **Utilities** | `XLU` | 🟢 `+0.31%` | `+2.36%` |
-| **Real Estate** | `XLRE` | 🟢 `+0.27%` | `-2.68%` |
-| **Consumer Staples** | `XLP` | 🟢 `+0.01%` | `-0.28%` |
-| **Consumer Discretionary** | `XLY` | 🔴 `-0.50%` | `-1.29%` |
-| **Healthcare** | `XLV` | 🔴 `-0.73%` | `-3.78%` |
-| **Financials** | `XLF` | 🔴 `-1.08%` | `-4.41%` |
-| **Energy** | `XLE` | 🔴 `-1.29%` | `-1.10%` |
+| **Utilities** | `XLU` | 🟢 `+0.34%` | `+2.38%` |
+| **Real Estate** | `XLRE` | 🟢 `+0.23%` | `-2.73%` |
+| **Consumer Staples** | `XLP` | 🟢 `+0.03%` | `-0.26%` |
+| **Consumer Discretionary** | `XLY` | 🔴 `-0.49%` | `-1.28%` |
+| **Healthcare** | `XLV` | 🔴 `-0.72%` | `-3.76%` |
+| **Financials** | `XLF` | 🔴 `-1.07%` | `-4.39%` |
+| **Energy** | `XLE` | 🔴 `-1.27%` | `-1.09%` |
 
 ### 🎯 Top Momentum & Conviction Factor Rankings
 | Ticker | Price | 1-Day % | RSI (14) | 20-DMA Trend | Conviction Score |
@@ -60,7 +60,7 @@
 | **GOOGL** | $291.71 | 🟢 `+0.03%` | `46.47` | Bullish (Above 20-DMA) | **48 / 100** |
 | **NVDA** | $150.57 | 🔴 `-0.76%` | `42.96` | Bearish (Below 20-DMA) | **42 / 100** |
 | **AMZN** | $258.78 | 🔴 `-1.41%` | `44.71` | Bearish (Below 20-DMA) | **40 / 100** |
-| **BRK-B** | $574.63 | 🔴 `-0.23%` | `33.99` | Bearish (Below 20-DMA) | **40 / 100** |
+| **BRK-B** | $574.46 | 🔴 `-0.26%` | `33.87` | Bearish (Below 20-DMA) | **40 / 100** |
 | **AAPL** | $346.85 | 🔴 `-1.17%` | `40.84` | Bearish (Below 20-DMA) | **39 / 100** |
 
 ---
