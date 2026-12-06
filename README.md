@@ -6,20 +6,20 @@
 
 > **System Pulse** is an automated dual-engine telemetry dashboard. It monitors 24/7 cloud infrastructure health across Oracle Cloud / APIs and generates daily quantitative market sector momentum & factor scores at market close.
 
-*Last Telemetry Refresh: `2026-12-05 02:59:44 UTC`*
+*Last Telemetry Refresh: `2026-12-06 02:36:32 UTC`*
 
 ---
 
 ## 🛰️ 1. Cloud Infrastructure & Service Health
 
-**Overall Status:** `🟢 Operational` | **Uptime:** `100.0%` | **Avg Latency:** `53.14 ms`
+**Overall Status:** `🟢 Operational` | **Uptime:** `100.0%` | **Avg Latency:** `116.3 ms`
 
 | Monitored Service | Target / Endpoint | Status | Response Time |
 | :--- | :--- | :---: | :---: |
-| **Oracle Always-Free Production Cluster** | `tcp://cloud-node-01.internal:22` | 🟢 UP | `7.28 ms` *(code: 200)* |
-| **GitHub Core API** | `https://api.github.com/zen` | 🟢 UP | `25.73 ms` *(code: 200)* |
-| **SEC EDGAR API Gateway** | `https://data.sec.gov/submissions/...` | 🟢 UP | `63.08 ms` *(code: 200)* |
-| **PyPI Package Registry** | `https://pypi.org/pypi/requests/json` | 🟢 UP | `116.45 ms` *(code: 200)* |
+| **Oracle Always-Free Production Cluster** | `tcp://cloud-node-01.internal:22` | 🟢 UP | `42.92 ms` *(code: 200)* |
+| **GitHub Core API** | `https://api.github.com/zen` | 🟢 UP | `135.21 ms` *(code: 200)* |
+| **SEC EDGAR API Gateway** | `https://data.sec.gov/submissions/...` | 🟢 UP | `244.02 ms` *(code: 200)* |
+| **PyPI Package Registry** | `https://pypi.org/pypi/requests/json` | 🟢 UP | `43.07 ms` *(code: 200)* |
 
 ---
 
@@ -33,7 +33,7 @@
 | **S&P 500** (`^GSPC`) | $7,297.07 | 🔴 `-1.47%` |
 | **Nasdaq Composite** (`^IXIC`) | $24,186.78 | 🔴 `-2.37%` |
 | **Dow Jones** (`^DJI`) | $50,760.79 | 🔴 `-0.77%` |
-| **Russell 2000** (`^RUT`) | $2,772.90 | 🔴 `-0.21%` |
+| **Russell 2000** (`^RUT`) | $2,772.91 | 🔴 `-0.21%` |
 | **CBOE Volatility (VIX)** (`^VIX`) | $21.67 | 🟢 `+17.39%` |
 | **US 10-Year Yield** (`^TNX`) | $5.02 | 🔴 `-1.06%` |
 

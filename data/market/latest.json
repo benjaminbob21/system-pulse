@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-05T02:59:42.807548+00:00",
-  "formatted_time": "2026-12-05 02:59:42 UTC",
-  "date": "2026-12-05",
+  "timestamp": "2026-12-06T02:36:29.321581+00:00",
+  "formatted_time": "2026-12-06 02:36:29 UTC",
+  "date": "2026-12-06",
   "market_regime": "Neutral / Stable",
   "vix_level": 21.67,
   "indices": [
@@ -26,7 +26,7 @@
     {
       "ticker": "^RUT",
       "name": "Russell 2000",
-      "price": 2772.9,
+      "price": 2772.91,
       "change_pct": -0.21
     },
     {
