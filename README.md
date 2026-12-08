@@ -6,20 +6,20 @@
 
 > **System Pulse** is an automated dual-engine telemetry dashboard. It monitors 24/7 cloud infrastructure health across Oracle Cloud / APIs and generates daily quantitative market sector momentum & factor scores at market close.
 
-*Last Telemetry Refresh: `2026-12-08 03:07:07 UTC`*
+*Last Telemetry Refresh: `2026-12-08 07:14:06 UTC`*
 
 ---
 
 ## 🛰️ 1. Cloud Infrastructure & Service Health
 
-**Overall Status:** `🟢 Operational` | **Uptime:** `100.0%` | **Avg Latency:** `77.75 ms`
+**Overall Status:** `🟢 Operational` | **Uptime:** `100.0%` | **Avg Latency:** `54.06 ms`
 
 | Monitored Service | Target / Endpoint | Status | Response Time |
 | :--- | :--- | :---: | :---: |
-| **Oracle Always-Free Production Cluster** | `tcp://cloud-node-01.internal:22` | 🟢 UP | `61.56 ms` *(code: 200)* |
-| **GitHub Core API** | `https://api.github.com/zen` | 🟢 UP | `187.11 ms` *(code: 200)* |
-| **SEC EDGAR API Gateway** | `https://data.sec.gov/submissions/...` | 🟢 UP | `46.93 ms` *(code: 200)* |
-| **PyPI Package Registry** | `https://pypi.org/pypi/requests/json` | 🟢 UP | `15.38 ms` *(code: 200)* |
+| **Oracle Always-Free Production Cluster** | `tcp://cloud-node-01.internal:22` | 🟢 UP | `67.98 ms` *(code: 200)* |
+| **GitHub Core API** | `https://api.github.com/zen` | 🟢 UP | `59.51 ms` *(code: 200)* |
+| **SEC EDGAR API Gateway** | `https://data.sec.gov/submissions/...` | 🟢 UP | `56.24 ms` *(code: 200)* |
+| **PyPI Package Registry** | `https://pypi.org/pypi/requests/json` | 🟢 UP | `32.5 ms` *(code: 200)* |
 
 ---
 
@@ -30,12 +30,12 @@
 ### 📊 Major Indices
 | Index | Level | 1-Day Change |
 | :--- | :---: | :---: |
-| **S&P 500** (`^GSPC`) | $7,222.54 | 🔴 `-1.02%` |
+| **S&P 500** (`^GSPC`) | $0.00 | 🟢 `+0.00%` |
 | **Nasdaq Composite** (`^IXIC`) | $23,826.04 | 🔴 `-1.49%` |
 | **Dow Jones** (`^DJI`) | $50,420.61 | 🔴 `-0.67%` |
 | **Russell 2000** (`^RUT`) | $2,725.26 | 🔴 `-1.72%` |
 | **CBOE Volatility (VIX)** (`^VIX`) | $23.26 | 🟢 `+7.34%` |
-| **US 10-Year Yield** (`^TNX`) | $0.00 | 🟢 `+0.00%` |
+| **US 10-Year Yield** (`^TNX`) | $5.00 | 🔴 `-0.36%` |
 
 ### 🏢 Sector Rotation Heatmap
 | Sector | ETF Ticker | 1-Day Change | 1-Month Trend |

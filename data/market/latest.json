@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-08T03:07:05.172588+00:00",
-  "formatted_time": "2026-12-08 03:07:05 UTC",
+  "timestamp": "2026-12-08T07:14:04.742895+00:00",
+  "formatted_time": "2026-12-08 07:14:04 UTC",
   "date": "2026-12-08",
   "market_regime": "Risk-Off (High Volatility / Defensive)",
   "vix_level": 23.26,
@@ -8,8 +8,8 @@
     {
       "ticker": "^GSPC",
       "name": "S&P 500",
-      "price": 7222.54,
-      "change_pct": -1.02
+      "price": 0.0,
+      "change_pct": 0.0
     },
     {
       "ticker": "^IXIC",
@@ -38,8 +38,8 @@
     {
       "ticker": "^TNX",
       "name": "US 10-Year Yield",
-      "price": 0.0,
-      "change_pct": 0.0
+      "price": 5.0,
+      "change_pct": -0.36
     }
   ],
   "sectors": [
