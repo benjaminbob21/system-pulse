@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-09T00:14:27.356947+00:00",
-  "formatted_time": "2026-12-09 00:14:27 UTC",
+  "timestamp": "2026-12-09T06:00:38.255716+00:00",
+  "formatted_time": "2026-12-09 06:00:38 UTC",
   "date": "2026-12-09",
-  "market_regime": "Risk-On (Low Volatility)",
-  "vix_level": 0.0,
+  "market_regime": "Neutral / Stable",
+  "vix_level": 21.83,
   "indices": [
     {
       "ticker": "^GSPC",
@@ -32,8 +32,8 @@
     {
       "ticker": "^VIX",
       "name": "CBOE Volatility (VIX)",
-      "price": 0.0,
-      "change_pct": 0.0
+      "price": 21.83,
+      "change_pct": -6.15
     },
     {
       "ticker": "^TNX",
