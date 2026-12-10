@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-10T04:25:21.043026+00:00",
-  "formatted_time": "2026-12-10 04:25:21 UTC",
+  "timestamp": "2026-12-10T09:54:05.668096+00:00",
+  "formatted_time": "2026-12-10 09:54:05 UTC",
   "date": "2026-12-10",
   "market_regime": "Neutral / Stable",
-  "vix_level": 20.73,
+  "vix_level": 21.54,
   "indices": [
     {
       "ticker": "^GSPC",
@@ -26,14 +26,14 @@
     {
       "ticker": "^RUT",
       "name": "Russell 2000",
-      "price": 2734.85,
-      "change_pct": 0.68
+      "price": 0.0,
+      "change_pct": 0.0
     },
     {
       "ticker": "^VIX",
       "name": "CBOE Volatility (VIX)",
-      "price": 20.73,
-      "change_pct": -5.04
+      "price": 21.54,
+      "change_pct": 3.91
     },
     {
       "ticker": "^TNX",

@@ -6,26 +6,26 @@
 
 > **System Pulse** is an automated dual-engine telemetry dashboard. It monitors 24/7 cloud infrastructure health across Oracle Cloud / APIs and generates daily quantitative market sector momentum & factor scores at market close.
 
-*Last Telemetry Refresh: `2026-12-10 04:25:22 UTC`*
+*Last Telemetry Refresh: `2026-12-10 09:54:08 UTC`*
 
 ---
 
 ## 🛰️ 1. Cloud Infrastructure & Service Health
 
-**Overall Status:** `🟢 Operational` | **Uptime:** `100.0%` | **Avg Latency:** `50.43 ms`
+**Overall Status:** `🟢 Operational` | **Uptime:** `100.0%` | **Avg Latency:** `72.58 ms`
 
 | Monitored Service | Target / Endpoint | Status | Response Time |
 | :--- | :--- | :---: | :---: |
-| **Oracle Always-Free Production Cluster** | `tcp://cloud-node-01.internal:22` | 🟢 UP | `68.2 ms` *(code: 200)* |
-| **GitHub Core API** | `https://api.github.com/zen` | 🟢 UP | `11.07 ms` *(code: 200)* |
-| **SEC EDGAR API Gateway** | `https://data.sec.gov/submissions/...` | 🟢 UP | `97.5 ms` *(code: 200)* |
-| **PyPI Package Registry** | `https://pypi.org/pypi/requests/json` | 🟢 UP | `24.94 ms` *(code: 200)* |
+| **Oracle Always-Free Production Cluster** | `tcp://cloud-node-01.internal:22` | 🟢 UP | `26.95 ms` *(code: 200)* |
+| **GitHub Core API** | `https://api.github.com/zen` | 🟢 UP | `106.36 ms` *(code: 200)* |
+| **SEC EDGAR API Gateway** | `https://data.sec.gov/submissions/...` | 🟢 UP | `115.68 ms` *(code: 200)* |
+| **PyPI Package Registry** | `https://pypi.org/pypi/requests/json` | 🟢 UP | `41.34 ms` *(code: 200)* |
 
 ---
 
 ## 📈 2. Daily Market Pulse & Sector Momentum
 
-**Macro Regime:** `Neutral / Stable` | **VIX Volatility:** `20.73`
+**Macro Regime:** `Neutral / Stable` | **VIX Volatility:** `21.54`
 
 ### 📊 Major Indices
 | Index | Level | 1-Day Change |
@@ -33,8 +33,8 @@
 | **S&P 500** (`^GSPC`) | $7,258.07 | 🟢 `+0.01%` |
 | **Nasdaq Composite** (`^IXIC`) | $24,063.38 | 🟢 `+0.16%` |
 | **Dow Jones** (`^DJI`) | $50,735.17 | 🔴 `-0.01%` |
-| **Russell 2000** (`^RUT`) | $2,734.85 | 🟢 `+0.68%` |
-| **CBOE Volatility (VIX)** (`^VIX`) | $20.73 | 🔴 `-5.04%` |
+| **Russell 2000** (`^RUT`) | $0.00 | 🟢 `+0.00%` |
+| **CBOE Volatility (VIX)** (`^VIX`) | $21.54 | 🟢 `+3.91%` |
 | **US 10-Year Yield** (`^TNX`) | $4.94 | 🔴 `-1.34%` |
 
 ### 🏢 Sector Rotation Heatmap
