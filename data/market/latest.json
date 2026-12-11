@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-11T06:44:12.564315+00:00",
-  "formatted_time": "2026-12-11 06:44:12 UTC",
+  "timestamp": "2026-12-11T11:03:54.325976+00:00",
+  "formatted_time": "2026-12-11 11:03:54 UTC",
   "date": "2026-12-11",
   "market_regime": "Risk-Off (High Volatility / Defensive)",
-  "vix_level": 26.23,
+  "vix_level": 25.83,
   "indices": [
     {
       "ticker": "^GSPC",
@@ -20,8 +20,8 @@
     {
       "ticker": "^DJI",
       "name": "Dow Jones",
-      "price": 0.0,
-      "change_pct": 0.0
+      "price": 49148.59,
+      "change_pct": -3.13
     },
     {
       "ticker": "^RUT",
@@ -32,8 +32,8 @@
     {
       "ticker": "^VIX",
       "name": "CBOE Volatility (VIX)",
-      "price": 26.23,
-      "change_pct": 26.53
+      "price": 25.83,
+      "change_pct": -1.52
     },
     {
       "ticker": "^TNX",
