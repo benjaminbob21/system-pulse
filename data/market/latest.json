@@ -1,15 +1,15 @@
 {
-  "timestamp": "2026-12-12T11:23:10.083507+00:00",
-  "formatted_time": "2026-12-12 11:23:10 UTC",
-  "date": "2026-12-12",
+  "timestamp": "2026-12-13T09:14:29.275341+00:00",
+  "formatted_time": "2026-12-13 09:14:29 UTC",
+  "date": "2026-12-13",
   "market_regime": "Risk-Off (High Volatility / Defensive)",
   "vix_level": 23.25,
   "indices": [
     {
       "ticker": "^GSPC",
       "name": "S&P 500",
-      "price": 7066.17,
-      "change_pct": 0.28
+      "price": 0.0,
+      "change_pct": 0.0
     },
     {
       "ticker": "^IXIC",
