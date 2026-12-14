@@ -1,15 +1,15 @@
 {
-  "timestamp": "2026-12-13T09:14:29.275341+00:00",
-  "formatted_time": "2026-12-13 09:14:29 UTC",
-  "date": "2026-12-13",
+  "timestamp": "2026-12-14T09:38:17.500776+00:00",
+  "formatted_time": "2026-12-14 09:38:17 UTC",
+  "date": "2026-12-14",
   "market_regime": "Risk-Off (High Volatility / Defensive)",
-  "vix_level": 23.25,
+  "vix_level": 22.77,
   "indices": [
     {
       "ticker": "^GSPC",
       "name": "S&P 500",
-      "price": 0.0,
-      "change_pct": 0.0
+      "price": 7066.17,
+      "change_pct": 0.28
     },
     {
       "ticker": "^IXIC",
@@ -32,8 +32,8 @@
     {
       "ticker": "^VIX",
       "name": "CBOE Volatility (VIX)",
-      "price": 23.25,
-      "change_pct": -11.36
+      "price": 22.77,
+      "change_pct": -2.06
     },
     {
       "ticker": "^TNX",
