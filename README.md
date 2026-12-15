@@ -6,62 +6,62 @@
 
 > **System Pulse** is an automated dual-engine telemetry dashboard. It monitors 24/7 cloud infrastructure health across Oracle Cloud / APIs and generates daily quantitative market sector momentum & factor scores at market close.
 
-*Last Telemetry Refresh: `2026-12-15 10:56:44 UTC`*
+*Last Telemetry Refresh: `2026-12-15 15:35:56 UTC`*
 
 ---
 
 ## 🛰️ 1. Cloud Infrastructure & Service Health
 
-**Overall Status:** `🟢 Operational` | **Uptime:** `100.0%` | **Avg Latency:** `68.11 ms`
+**Overall Status:** `🟢 Operational` | **Uptime:** `100.0%` | **Avg Latency:** `86.0 ms`
 
 | Monitored Service | Target / Endpoint | Status | Response Time |
 | :--- | :--- | :---: | :---: |
-| **Oracle Always-Free Production Cluster** | `tcp://cloud-node-01.internal:22` | 🟢 UP | `51.62 ms` *(code: 200)* |
-| **GitHub Core API** | `https://api.github.com/zen` | 🟢 UP | `158.6 ms` *(code: 200)* |
-| **SEC EDGAR API Gateway** | `https://data.sec.gov/submissions/...` | 🟢 UP | `33.79 ms` *(code: 200)* |
-| **PyPI Package Registry** | `https://pypi.org/pypi/requests/json` | 🟢 UP | `28.43 ms` *(code: 200)* |
+| **Oracle Always-Free Production Cluster** | `tcp://cloud-node-01.internal:22` | 🟢 UP | `87.17 ms` *(code: 200)* |
+| **GitHub Core API** | `https://api.github.com/zen` | 🟢 UP | `47.41 ms` *(code: 403)* |
+| **SEC EDGAR API Gateway** | `https://data.sec.gov/submissions/...` | 🟢 UP | `177.62 ms` *(code: 200)* |
+| **PyPI Package Registry** | `https://pypi.org/pypi/requests/json` | 🟢 UP | `31.81 ms` *(code: 200)* |
 
 ---
 
 ## 📈 2. Daily Market Pulse & Sector Momentum
 
-**Macro Regime:** `Risk-Off (High Volatility / Defensive)` | **VIX Volatility:** `24.1`
+**Macro Regime:** `Risk-Off (High Volatility / Defensive)` | **VIX Volatility:** `24.96`
 
 ### 📊 Major Indices
 | Index | Level | 1-Day Change |
 | :--- | :---: | :---: |
-| **S&P 500** (`^GSPC`) | $6,984.58 | 🔴 `-1.15%` |
-| **Nasdaq Composite** (`^IXIC`) | $23,308.75 | 🔴 `-1.18%` |
-| **Dow Jones** (`^DJI`) | $48,499.55 | 🔴 `-1.01%` |
-| **Russell 2000** (`^RUT`) | $2,620.58 | 🔴 `-0.97%` |
-| **CBOE Volatility (VIX)** (`^VIX`) | $24.10 | 🔴 `-2.07%` |
-| **US 10-Year Yield** (`^TNX`) | $4.86 | 🔴 `-0.49%` |
+| **S&P 500** (`^GSPC`) | $6,960.37 | 🔴 `-0.35%` |
+| **Nasdaq Composite** (`^IXIC`) | $23,327.29 | 🟢 `+0.08%` |
+| **Dow Jones** (`^DJI`) | $48,121.90 | 🔴 `-0.78%` |
+| **Russell 2000** (`^RUT`) | $2,614.74 | 🔴 `-0.22%` |
+| **CBOE Volatility (VIX)** (`^VIX`) | $24.96 | 🟢 `+1.42%` |
+| **US 10-Year Yield** (`^TNX`) | $4.86 | 🔴 `-0.04%` |
 
 ### 🏢 Sector Rotation Heatmap
 | Sector | ETF Ticker | 1-Day Change | 1-Month Trend |
 | :--- | :---: | :---: | :---: |
-| **Utilities** | `XLU` | 🟢 `+0.81%` | `-4.47%` |
-| **Consumer Discretionary** | `XLY` | 🟢 `+0.14%` | `-2.30%` |
-| **Real Estate** | `XLRE` | 🔴 `-0.07%` | `-1.60%` |
-| **Consumer Staples** | `XLP` | 🔴 `-0.26%` | `-3.83%` |
-| **Healthcare** | `XLV` | 🔴 `-0.59%` | `-5.05%` |
-| **Industrials** | `XLI` | 🔴 `-0.84%` | `-2.12%` |
-| **Energy** | `XLE` | 🔴 `-0.92%` | `-8.49%` |
-| **Financials** | `XLF` | 🔴 `-1.20%` | `-7.77%` |
-| **Materials** | `XLB` | 🔴 `-1.52%` | `-4.60%` |
-| **Technology** | `XLK` | 🔴 `-1.85%` | `-7.02%` |
+| **Real Estate** | `XLRE` | 🟢 `+0.55%` | `-1.06%` |
+| **Utilities** | `XLU` | 🟢 `+0.18%` | `-4.30%` |
+| **Technology** | `XLK` | 🔴 `-0.07%` | `-7.09%` |
+| **Consumer Discretionary** | `XLY` | 🔴 `-0.26%` | `-2.56%` |
+| **Consumer Staples** | `XLP` | 🔴 `-0.35%` | `-4.17%` |
+| **Industrials** | `XLI` | 🔴 `-0.60%` | `-2.71%` |
+| **Energy** | `XLE` | 🔴 `-0.70%` | `-9.14%` |
+| **Financials** | `XLF` | 🔴 `-0.86%` | `-8.56%` |
+| **Healthcare** | `XLV` | 🔴 `-0.90%` | `-5.90%` |
+| **Materials** | `XLB` | 🔴 `-0.90%` | `-5.46%` |
 
 ### 🎯 Top Momentum & Conviction Factor Rankings
 | Ticker | Price | 1-Day % | RSI (14) | 20-DMA Trend | Conviction Score |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **TSLA** | $362.57 | 🟢 `+3.84%` | `41.91` | Bearish (Below 20-DMA) | **65 / 100** |
-| **AVGO** | $348.12 | 🔴 `-0.76%` | `62.71` | Bullish (Above 20-DMA) | **52 / 100** |
-| **AMZN** | $253.28 | 🟢 `+0.35%` | `48.08` | Bearish (Below 20-DMA) | **50 / 100** |
-| **LLY** | $1,363.35 | 🔴 `-0.84%` | `49.74` | Bearish (Below 20-DMA) | **45 / 100** |
-| **BRK-B** | $561.38 | 🟢 `+0.12%` | `39.19` | Bearish (Below 20-DMA) | **45 / 100** |
-| **GOOGL** | $266.59 | 🔴 `-0.84%` | `39.71` | Bearish (Below 20-DMA) | **40 / 100** |
-| **META** | $659.14 | 🔴 `-4.03%` | `65.5` | Bullish (Above 20-DMA) | **37 / 100** |
-| **AAPL** | $332.67 | 🔴 `-1.77%` | `34.13` | Bearish (Below 20-DMA) | **33 / 100** |
+| **META** | $670.12 | 🟢 `+1.67%` | `69.87` | Bullish (Above 20-DMA) | **68 / 100** |
+| **AVGO** | $352.88 | 🟢 `+1.37%` | `70.18` | Bullish (Above 20-DMA) | **66 / 100** |
+| **TSLA** | $369.83 | 🟢 `+2.00%` | `44.99` | Bearish (Below 20-DMA) | **57 / 100** |
+| **AMZN** | $255.12 | 🟢 `+0.73%` | `52.64` | Bearish (Below 20-DMA) | **54 / 100** |
+| **AMD** | $409.01 | 🟢 `+0.13%` | `49.15` | Bearish (Below 20-DMA) | **50 / 100** |
+| **GOOGL** | $266.46 | 🔴 `-0.05%` | `41.34` | Bearish (Below 20-DMA) | **45 / 100** |
+| **LLY** | $1,356.15 | 🔴 `-0.53%` | `37.62` | Bearish (Below 20-DMA) | **41 / 100** |
+| **MSFT** | $429.51 | 🟢 `+0.31%` | `24.58` | Bearish (Below 20-DMA) | **38 / 100** |
 
 ---
 
