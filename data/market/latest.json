@@ -1,215 +1,215 @@
 {
-  "timestamp": "2026-12-22T02:49:32.594556+00:00",
-  "formatted_time": "2026-12-22 02:49:32 UTC",
+  "timestamp": "2026-12-22T19:59:21.381304+00:00",
+  "formatted_time": "2026-12-22 19:59:21 UTC",
   "date": "2026-12-22",
   "market_regime": "Neutral / Stable",
-  "vix_level": 17.0,
+  "vix_level": 17.57,
   "indices": [
     {
       "ticker": "^GSPC",
       "name": "S&P 500",
-      "price": 7349.16,
-      "change_pct": 0.66
+      "price": 7304.67,
+      "change_pct": -0.61
     },
     {
       "ticker": "^IXIC",
       "name": "Nasdaq Composite",
-      "price": 25017.28,
-      "change_pct": 0.52
+      "price": 24688.25,
+      "change_pct": -1.32
     },
     {
       "ticker": "^DJI",
       "name": "Dow Jones",
-      "price": 49799.83,
-      "change_pct": 0.45
+      "price": 49738.79,
+      "change_pct": -0.12
     },
     {
       "ticker": "^RUT",
       "name": "Russell 2000",
-      "price": 2695.66,
-      "change_pct": 0.32
+      "price": 2676.77,
+      "change_pct": -0.7
     },
     {
       "ticker": "^VIX",
       "name": "CBOE Volatility (VIX)",
-      "price": 17.0,
-      "change_pct": -2.24
+      "price": 17.57,
+      "change_pct": 3.35
     },
     {
       "ticker": "^TNX",
       "name": "US 10-Year Yield",
-      "price": 5.01,
-      "change_pct": 0.62
+      "price": 5.02,
+      "change_pct": 0.12
     }
   ],
   "sectors": [
     {
       "ticker": "XLE",
       "sector": "Energy",
-      "price": 60.55,
-      "day_change_pct": 1.51,
-      "month_change_pct": 1.81
-    },
-    {
-      "ticker": "XLI",
-      "sector": "Industrials",
-      "price": 166.75,
-      "day_change_pct": 0.79,
-      "month_change_pct": 2.97
-    },
-    {
-      "ticker": "XLB",
-      "sector": "Materials",
-      "price": 48.85,
-      "day_change_pct": 0.6,
-      "month_change_pct": -1.3
-    },
-    {
-      "ticker": "XLU",
-      "sector": "Utilities",
-      "price": 42.84,
-      "day_change_pct": 0.52,
-      "month_change_pct": -0.3
-    },
-    {
-      "ticker": "XLF",
-      "sector": "Financials",
-      "price": 54.95,
-      "day_change_pct": 0.46,
-      "month_change_pct": -0.87
-    },
-    {
-      "ticker": "XLV",
-      "sector": "Healthcare",
-      "price": 178.06,
-      "day_change_pct": 0.41,
-      "month_change_pct": -0.36
-    },
-    {
-      "ticker": "XLK",
-      "sector": "Technology",
-      "price": 168.59,
-      "day_change_pct": 0.34,
-      "month_change_pct": 3.98
-    },
-    {
-      "ticker": "XLRE",
-      "sector": "Real Estate",
-      "price": 43.94,
-      "day_change_pct": 0.15,
+      "price": 61.51,
+      "day_change_pct": 1.59,
       "month_change_pct": 3.42
-    },
-    {
-      "ticker": "XLY",
-      "sector": "Consumer Discretionary",
-      "price": 117.54,
-      "day_change_pct": 0.12,
-      "month_change_pct": 0.75
     },
     {
       "ticker": "XLP",
       "sector": "Consumer Staples",
-      "price": 87.26,
-      "day_change_pct": -1.12,
-      "month_change_pct": -2.48
+      "price": 87.89,
+      "day_change_pct": 0.73,
+      "month_change_pct": -1.77
+    },
+    {
+      "ticker": "XLRE",
+      "sector": "Real Estate",
+      "price": 44.19,
+      "day_change_pct": 0.56,
+      "month_change_pct": 4.0
+    },
+    {
+      "ticker": "XLU",
+      "sector": "Utilities",
+      "price": 43.01,
+      "day_change_pct": 0.39,
+      "month_change_pct": 0.09
+    },
+    {
+      "ticker": "XLY",
+      "sector": "Consumer Discretionary",
+      "price": 117.89,
+      "day_change_pct": 0.3,
+      "month_change_pct": 1.06
+    },
+    {
+      "ticker": "XLF",
+      "sector": "Financials",
+      "price": 55.1,
+      "day_change_pct": 0.28,
+      "month_change_pct": -0.59
+    },
+    {
+      "ticker": "XLV",
+      "sector": "Healthcare",
+      "price": 178.54,
+      "day_change_pct": 0.27,
+      "month_change_pct": -0.09
+    },
+    {
+      "ticker": "XLB",
+      "sector": "Materials",
+      "price": 48.94,
+      "day_change_pct": 0.18,
+      "month_change_pct": -1.11
+    },
+    {
+      "ticker": "XLI",
+      "sector": "Industrials",
+      "price": 166.18,
+      "day_change_pct": -0.34,
+      "month_change_pct": 2.62
+    },
+    {
+      "ticker": "XLK",
+      "sector": "Technology",
+      "price": 164.23,
+      "day_change_pct": -2.59,
+      "month_change_pct": 1.29
     }
   ],
   "top_movers": [
     {
-      "ticker": "AVGO",
-      "price": 399.79,
-      "day_change_pct": 2.42,
-      "rsi14": 71.77,
-      "trend_20d": "Bullish (Above 20-DMA)",
-      "momentum_score": 72
-    },
-    {
       "ticker": "META",
-      "price": 722.49,
-      "day_change_pct": 1.41,
-      "rsi14": 68.73,
+      "price": 732.11,
+      "day_change_pct": 1.33,
+      "rsi14": 70.73,
       "trend_20d": "Bullish (Above 20-DMA)",
-      "momentum_score": 66
+      "momentum_score": 67
     },
     {
       "ticker": "AMZN",
-      "price": 269.62,
-      "day_change_pct": 1.98,
-      "rsi14": 57.42,
+      "price": 271.93,
+      "day_change_pct": 0.86,
+      "rsi14": 59.38,
       "trend_20d": "Bullish (Above 20-DMA)",
-      "momentum_score": 63
-    },
-    {
-      "ticker": "GOOGL",
-      "price": 290.16,
-      "day_change_pct": 2.72,
-      "rsi14": 43.16,
-      "trend_20d": "Bullish (Above 20-DMA)",
-      "momentum_score": 60
-    },
-    {
-      "ticker": "MSFT",
-      "price": 458.76,
-      "day_change_pct": 1.46,
-      "rsi14": 44.26,
-      "trend_20d": "Bearish (Below 20-DMA)",
-      "momentum_score": 54
-    },
-    {
-      "ticker": "AAPL",
-      "price": 342.01,
-      "day_change_pct": 1.26,
-      "rsi14": 41.86,
-      "trend_20d": "Bearish (Below 20-DMA)",
-      "momentum_score": 52
+      "momentum_score": 58
     },
     {
       "ticker": "BRK-B",
-      "price": 577.74,
-      "day_change_pct": 0.27,
-      "rsi14": 53.05,
+      "price": 582.79,
+      "day_change_pct": 0.87,
+      "rsi14": 54.97,
       "trend_20d": "Bullish (Above 20-DMA)",
-      "momentum_score": 52
+      "momentum_score": 56
     },
     {
-      "ticker": "NVDA",
-      "price": 141.44,
-      "day_change_pct": 0.16,
-      "rsi14": 39.19,
+      "ticker": "GOOGL",
+      "price": 289.1,
+      "day_change_pct": -0.37,
+      "rsi14": 48.16,
       "trend_20d": "Bullish (Above 20-DMA)",
+      "momentum_score": 47
+    },
+    {
+      "ticker": "AAPL",
+      "price": 341.58,
+      "day_change_pct": -0.13,
+      "rsi14": 41.72,
+      "trend_20d": "Bearish (Below 20-DMA)",
       "momentum_score": 45
     },
     {
-      "ticker": "AMD",
-      "price": 504.94,
-      "day_change_pct": -1.54,
-      "rsi14": 56.96,
-      "trend_20d": "Bullish (Above 20-DMA)",
-      "momentum_score": 45
-    },
-    {
-      "ticker": "JPM",
-      "price": 305.93,
-      "day_change_pct": 0.56,
-      "rsi14": 33.02,
+      "ticker": "MSFT",
+      "price": 457.0,
+      "day_change_pct": -0.38,
+      "rsi14": 43.32,
       "trend_20d": "Bearish (Below 20-DMA)",
       "momentum_score": 44
     },
     {
-      "ticker": "LLY",
-      "price": 1314.47,
-      "day_change_pct": -0.04,
-      "rsi14": 35.45,
+      "ticker": "JPM",
+      "price": 307.35,
+      "day_change_pct": 0.46,
+      "rsi14": 33.55,
       "trend_20d": "Bearish (Below 20-DMA)",
-      "momentum_score": 42
+      "momentum_score": 44
     },
     {
       "ticker": "TSLA",
-      "price": 391.54,
-      "day_change_pct": -0.46,
-      "rsi14": 37.31,
+      "price": 391.76,
+      "day_change_pct": 0.06,
+      "rsi14": 37.35,
       "trend_20d": "Bullish (Above 20-DMA)",
-      "momentum_score": 41
+      "momentum_score": 43
+    },
+    {
+      "ticker": "AVGO",
+      "price": 387.53,
+      "day_change_pct": -3.07,
+      "rsi14": 66.45,
+      "trend_20d": "Bullish (Above 20-DMA)",
+      "momentum_score": 42
+    },
+    {
+      "ticker": "LLY",
+      "price": 1319.98,
+      "day_change_pct": 0.42,
+      "rsi14": 25.72,
+      "trend_20d": "Bearish (Below 20-DMA)",
+      "momentum_score": 39
+    },
+    {
+      "ticker": "NVDA",
+      "price": 135.15,
+      "day_change_pct": -4.45,
+      "rsi14": 38.3,
+      "trend_20d": "Bearish (Below 20-DMA)",
+      "momentum_score": 21
+    },
+    {
+      "ticker": "AMD",
+      "price": 470.36,
+      "day_change_pct": -6.85,
+      "rsi14": 51.94,
+      "trend_20d": "Bullish (Above 20-DMA)",
+      "momentum_score": 16
     }
   ]
 }
