@@ -6,20 +6,20 @@
 
 > **System Pulse** is an automated dual-engine telemetry dashboard. It monitors 24/7 cloud infrastructure health across Oracle Cloud / APIs and generates daily quantitative market sector momentum & factor scores at market close.
 
-*Last Telemetry Refresh: `2026-12-21 21:47:15 UTC`*
+*Last Telemetry Refresh: `2026-12-22 02:49:34 UTC`*
 
 ---
 
 ## 🛰️ 1. Cloud Infrastructure & Service Health
 
-**Overall Status:** `🟢 Operational` | **Uptime:** `100.0%` | **Avg Latency:** `65.92 ms`
+**Overall Status:** `🟢 Operational` | **Uptime:** `100.0%` | **Avg Latency:** `93.3 ms`
 
 | Monitored Service | Target / Endpoint | Status | Response Time |
 | :--- | :--- | :---: | :---: |
-| **Oracle Always-Free Production Cluster** | `tcp://cloud-node-01.internal:22` | 🟢 UP | `51.61 ms` *(code: 200)* |
-| **GitHub Core API** | `https://api.github.com/zen` | 🟢 UP | `167.5 ms` *(code: 200)* |
-| **SEC EDGAR API Gateway** | `https://data.sec.gov/submissions/...` | 🟢 UP | `34.89 ms` *(code: 200)* |
-| **PyPI Package Registry** | `https://pypi.org/pypi/requests/json` | 🟢 UP | `9.7 ms` *(code: 200)* |
+| **Oracle Always-Free Production Cluster** | `tcp://cloud-node-01.internal:22` | 🟢 UP | `40.11 ms` *(code: 200)* |
+| **GitHub Core API** | `https://api.github.com/zen` | 🟢 UP | `132.81 ms` *(code: 200)* |
+| **SEC EDGAR API Gateway** | `https://data.sec.gov/submissions/...` | 🟢 UP | `137.78 ms` *(code: 200)* |
+| **PyPI Package Registry** | `https://pypi.org/pypi/requests/json` | 🟢 UP | `62.51 ms` *(code: 200)* |
 
 ---
 
@@ -31,7 +31,7 @@
 | Index | Level | 1-Day Change |
 | :--- | :---: | :---: |
 | **S&P 500** (`^GSPC`) | $7,349.16 | 🟢 `+0.66%` |
-| **Nasdaq Composite** (`^IXIC`) | $0.00 | 🟢 `+0.00%` |
+| **Nasdaq Composite** (`^IXIC`) | $25,017.28 | 🟢 `+0.52%` |
 | **Dow Jones** (`^DJI`) | $49,799.83 | 🟢 `+0.45%` |
 | **Russell 2000** (`^RUT`) | $2,695.66 | 🟢 `+0.32%` |
 | **CBOE Volatility (VIX)** (`^VIX`) | $17.00 | 🔴 `-2.24%` |
@@ -40,21 +40,21 @@
 ### 🏢 Sector Rotation Heatmap
 | Sector | ETF Ticker | 1-Day Change | 1-Month Trend |
 | :--- | :---: | :---: | :---: |
-| **Energy** | `XLE` | 🟢 `+0.83%` | `+1.14%` |
-| **Industrials** | `XLI` | 🟢 `+0.46%` | `+2.63%` |
-| **Technology** | `XLK` | 🟢 `+0.19%` | `+3.82%` |
-| **Financials** | `XLF` | 🟢 `+0.07%` | `-1.26%` |
-| **Healthcare** | `XLV` | 🟢 `+0.01%` | `-0.76%` |
-| **Consumer Discretionary** | `XLY` | 🔴 `-0.11%` | `+0.52%` |
-| **Materials** | `XLB` | 🔴 `-0.22%` | `-2.10%` |
-| **Utilities** | `XLU` | 🔴 `-0.30%` | `-1.11%` |
-| **Real Estate** | `XLRE` | 🔴 `-0.81%` | `+2.42%` |
-| **Consumer Staples** | `XLP` | 🔴 `-2.11%` | `-3.45%` |
+| **Energy** | `XLE` | 🟢 `+1.51%` | `+1.81%` |
+| **Industrials** | `XLI` | 🟢 `+0.79%` | `+2.97%` |
+| **Materials** | `XLB` | 🟢 `+0.60%` | `-1.30%` |
+| **Utilities** | `XLU` | 🟢 `+0.52%` | `-0.30%` |
+| **Financials** | `XLF` | 🟢 `+0.46%` | `-0.87%` |
+| **Healthcare** | `XLV` | 🟢 `+0.41%` | `-0.36%` |
+| **Technology** | `XLK` | 🟢 `+0.34%` | `+3.98%` |
+| **Real Estate** | `XLRE` | 🟢 `+0.15%` | `+3.42%` |
+| **Consumer Discretionary** | `XLY` | 🟢 `+0.12%` | `+0.75%` |
+| **Consumer Staples** | `XLP` | 🔴 `-1.12%` | `-2.48%` |
 
 ### 🎯 Top Momentum & Conviction Factor Rankings
 | Ticker | Price | 1-Day % | RSI (14) | 20-DMA Trend | Conviction Score |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **AVGO** | $399.79 | 🟢 `+2.24%` | `71.61` | Bullish (Above 20-DMA) | **72 / 100** |
+| **AVGO** | $399.79 | 🟢 `+2.42%` | `71.77` | Bullish (Above 20-DMA) | **72 / 100** |
 | **META** | $722.49 | 🟢 `+1.41%` | `68.73` | Bullish (Above 20-DMA) | **66 / 100** |
 | **AMZN** | $269.62 | 🟢 `+1.98%` | `57.42` | Bullish (Above 20-DMA) | **63 / 100** |
 | **GOOGL** | $290.16 | 🟢 `+2.72%` | `43.16` | Bullish (Above 20-DMA) | **60 / 100** |
